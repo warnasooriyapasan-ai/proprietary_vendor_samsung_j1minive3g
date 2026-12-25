@@ -2,16 +2,44 @@
 # Extracted from stock J106HDDS0AQH1 (Android 6.0.1)
 
 PRODUCT_COPY_FILES += \
+    vendor/samsung/j1minive3g/proprietary/bin/at_distributor:system/bin/at_distributor \
+    vendor/samsung/j1minive3g/proprietary/bin/batterysrv:system/bin/batterysrv \
     vendor/samsung/j1minive3g/proprietary/bin/bih_config.sh:system/bin/bih_config.sh \
     vendor/samsung/j1minive3g/proprietary/bin/calibration_init:system/bin/calibration_init \
+    vendor/samsung/j1minive3g/proprietary/bin/charge:system/bin/charge \
+    vendor/samsung/j1minive3g/proprietary/bin/connfwexe:system/bin/connfwexe \
+    vendor/samsung/j1minive3g/proprietary/bin/cp_diskserver:system/bin/cp_diskserver \
+    vendor/samsung/j1minive3g/proprietary/bin/ddexe:system/bin/ddexe \
+    vendor/samsung/j1minive3g/proprietary/bin/download:system/bin/download \
+    vendor/samsung/j1minive3g/proprietary/bin/engpc:system/bin/engpc \
     vendor/samsung/j1minive3g/proprietary/bin/ext_data.sh:system/bin/ext_data.sh \
     vendor/samsung/j1minive3g/proprietary/bin/ext_kill.sh:system/bin/ext_kill.sh \
+    vendor/samsung/j1minive3g/proprietary/bin/ext_symlink.sh:system/bin/ext_symlink.sh \
     vendor/samsung/j1minive3g/proprietary/bin/flush_slog_modem:system/bin/flush_slog_modem \
     vendor/samsung/j1minive3g/proprietary/bin/inputfreq.sh:system/bin/inputfreq.sh \
+    vendor/samsung/j1minive3g/proprietary/bin/macloader:system/bin/macloader \
+    vendor/samsung/j1minive3g/proprietary/bin/mfgloader:system/bin/mfgloader \
+    vendor/samsung/j1minive3g/proprietary/bin/modem_control:system/bin/modem_control \
+    vendor/samsung/j1minive3g/proprietary/bin/modemd:system/bin/modemd \
+    vendor/samsung/j1minive3g/proprietary/bin/phoneserver:system/bin/phoneserver \
+    vendor/samsung/j1minive3g/proprietary/bin/prepare_param.sh:system/bin/prepare_param.sh \
     vendor/samsung/j1minive3g/proprietary/bin/recoveryfreq.sh:system/bin/recoveryfreq.sh \
+    vendor/samsung/j1minive3g/proprietary/bin/refnotify:system/bin/refnotify \
+    vendor/samsung/j1minive3g/proprietary/bin/rild:system/bin/rild \
+    vendor/samsung/j1minive3g/proprietary/bin/scs:system/bin/scs \
+    vendor/samsung/j1minive3g/proprietary/bin/slog:system/bin/slog \
     vendor/samsung/j1minive3g/proprietary/bin/slogctl:system/bin/slogctl \
+    vendor/samsung/j1minive3g/proprietary/bin/slogmodem:system/bin/slogmodem \
+    vendor/samsung/j1minive3g/proprietary/bin/smdexe:system/bin/smdexe \
+    vendor/samsung/j1minive3g/proprietary/bin/wcnd:system/bin/wcnd \
+    vendor/samsung/j1minive3g/proprietary/bin/wlandutservice:system/bin/wlandutservice \
+    vendor/samsung/j1minive3g/proprietary/etc/audio_effects.conf:system/etc/audio_effects.conf \
     vendor/samsung/j1minive3g/proprietary/etc/audio_hw.xml:system/etc/audio_hw.xml \
     vendor/samsung/j1minive3g/proprietary/etc/audio_para:system/etc/audio_para \
+    vendor/samsung/j1minive3g/proprietary/etc/audio_policy.conf:system/etc/audio_policy.conf \
+    vendor/samsung/j1minive3g/proprietary/etc/bluetooth/bt_did.conf:system/etc/bluetooth/bt_did.conf \
+    vendor/samsung/j1minive3g/proprietary/etc/bluetooth/bt_stack.conf:system/etc/bluetooth/bt_stack.conf \
+    vendor/samsung/j1minive3g/proprietary/etc/bluetooth/iop_bt.db:system/etc/bluetooth/iop_bt.db \
     vendor/samsung/j1minive3g/proprietary/etc/connectivity_calibration.ini:system/etc/connectivity_calibration.ini \
     vendor/samsung/j1minive3g/proprietary/etc/connectivity_configure.ini:system/etc/connectivity_configure.ini \
     vendor/samsung/j1minive3g/proprietary/etc/feature_default.xml:system/etc/feature_default.xml \
@@ -20,6 +48,8 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/etc/floating_feature.xml:system/etc/floating_feature.xml \
     vendor/samsung/j1minive3g/proprietary/etc/gps.conf:system/etc/gps.conf \
     vendor/samsung/j1minive3g/proprietary/etc/gps.xml:system/etc/gps.xml \
+    vendor/samsung/j1minive3g/proprietary/etc/media_codecs.xml:system/etc/media_codecs.xml \
+    vendor/samsung/j1minive3g/proprietary/etc/media_profiles.xml:system/etc/media_profiles.xml \
     vendor/samsung/j1minive3g/proprietary/etc/mixer_paths.xml:system/etc/mixer_paths.xml \
     vendor/samsung/j1minive3g/proprietary/etc/nwk_info.xml:system/etc/nwk_info.xml \
     vendor/samsung/j1minive3g/proprietary/etc/purenandpackages.txt:system/etc/purenandpackages.txt \
@@ -30,6 +60,8 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/etc/somxreg.conf:system/etc/somxreg.conf \
     vendor/samsung/j1minive3g/proprietary/etc/spn-conf.xml:system/etc/spn-conf.xml \
     vendor/samsung/j1minive3g/proprietary/etc/tiny_hw.xml:system/etc/tiny_hw.xml \
+    vendor/samsung/j1minive3g/proprietary/etc/wifi/p2p_supplicant_overlay.conf:system/etc/wifi/p2p_supplicant_overlay.conf \
+    vendor/samsung/j1minive3g/proprietary/etc/wifi/wpa_supplicant_overlay.conf:system/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/samsung/j1minive3g/proprietary/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/audio.primary.sc8830.so:system/lib/hw/audio.primary.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/audio_policy.sc8830.so:system/lib/hw/audio_policy.sc8830.so \
@@ -159,6 +191,9 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/lib/soundfx/libaudioeffectoffload.so:system/lib/soundfx/libaudioeffectoffload.so \
     vendor/samsung/j1minive3g/proprietary/lib/soundfx/libaudiosa_sec.so:system/lib/soundfx/libaudiosa_sec.so \
     vendor/samsung/j1minive3g/proprietary/lib/soundfx/libmyspace.so:system/lib/soundfx/libmyspace.so \
+    vendor/samsung/j1minive3g/proprietary/usr/keylayout/gpio-keys.kl:system/usr/keylayout/gpio-keys.kl \
+    vendor/samsung/j1minive3g/proprietary/usr/keylayout/sci-keypad.kl:system/usr/keylayout/sci-keypad.kl \
+    vendor/samsung/j1minive3g/proprietary/vendor/firmware/vbc_eq:system/vendor/firmware/vbc_eq \
     vendor/samsung/j1minive3g/proprietary/vendor/lib/libWVStreamControlAPI_L3.so:system/vendor/lib/libWVStreamControlAPI_L3.so \
     vendor/samsung/j1minive3g/proprietary/vendor/lib/libbt-vendor.so:system/vendor/lib/libbt-vendor.so \
     vendor/samsung/j1minive3g/proprietary/vendor/lib/libwvdrm_L3.so:system/vendor/lib/libwvdrm_L3.so \
