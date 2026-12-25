@@ -70,7 +70,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/lib/hw/gralloc.sc8830.so:system/lib/hw/gralloc.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/hwcomposer.sc8830.so:system/lib/hw/hwcomposer.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/lights.sc8830.so:system/lib/hw/lights.sc8830.so \
-    vendor/samsung/j1minive3g/proprietary/lib/hw/power.sc8830.so:system/lib/hw/power.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/sensors.sc8830.so:system/lib/hw/sensors.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/sprd_gsp.sc8830.so:system/lib/hw/sprd_gsp.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/libAF.so:system/lib/libAF.so \
