@@ -1,0 +1,23 @@
+# Blocked by stock Android 6.0.1 SELinux over non-root ADB.
+# Pull these once TWRP recovery is running (or from unpacked stock system.img):
+bin/at_distributor
+bin/connfwexe
+bin/cp_diskserver
+bin/ddexe
+bin/engpc
+bin/ext_symlink.sh
+bin/macloader
+bin/mfgloader
+bin/modem_control
+bin/modemd
+bin/phoneserver
+bin/prepare_param.sh
+bin/refnotify
+bin/rild
+bin/scs
+bin/slog
+bin/slogmodem
+bin/smdexe
+bin/wlandutservice
+vendor/firmware/vbc_eq
+vendor/lib/mediadrm
