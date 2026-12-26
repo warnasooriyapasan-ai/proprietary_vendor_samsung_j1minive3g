@@ -60,8 +60,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/etc/somxreg.conf:system/etc/somxreg.conf \
     vendor/samsung/j1minive3g/proprietary/etc/spn-conf.xml:system/etc/spn-conf.xml \
     vendor/samsung/j1minive3g/proprietary/etc/tiny_hw.xml:system/etc/tiny_hw.xml \
-    vendor/samsung/j1minive3g/proprietary/etc/wifi/p2p_supplicant_overlay.conf:system/etc/wifi/p2p_supplicant_overlay.conf \
-    vendor/samsung/j1minive3g/proprietary/etc/wifi/wpa_supplicant_overlay.conf:system/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/samsung/j1minive3g/proprietary/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/audio.primary.sc8830.so:system/lib/hw/audio.primary.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/audio_policy.sc8830.so:system/lib/hw/audio_policy.sc8830.so \
