@@ -69,7 +69,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/lib/hw/gps.default.so:system/lib/hw/gps.default.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/gralloc.sc8830.so:system/lib/hw/gralloc.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/hwcomposer.sc8830.so:system/lib/hw/hwcomposer.sc8830.so \
-    vendor/samsung/j1minive3g/proprietary/lib/hw/lights.sc8830.so:system/lib/hw/lights.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/sensors.sc8830.so:system/lib/hw/sensors.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/hw/sprd_gsp.sc8830.so:system/lib/hw/sprd_gsp.sc8830.so \
     vendor/samsung/j1minive3g/proprietary/lib/libAF.so:system/lib/libAF.so \
@@ -181,17 +180,20 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/lib/libstagefright_sprd_soft_h264dec.so:system/lib/libstagefright_sprd_soft_h264dec.so \
     vendor/samsung/j1minive3g/proprietary/lib/libstagefright_sprd_soft_mpeg4dec.so:system/lib/libstagefright_sprd_soft_mpeg4dec.so \
     vendor/samsung/j1minive3g/proprietary/lib/libstagefright_sprd_vpxdec.so:system/lib/libstagefright_sprd_vpxdec.so \
+    vendor/samsung/j1minive3g/proprietary/lib/libdumpdata.so:system/lib/libdumpdata.so \
+    vendor/samsung/j1minive3g/proprietary/lib/libengbt.so:system/lib/libengbt.so \
+    vendor/samsung/j1minive3g/proprietary/lib/libiwnpi.so:system/lib/libiwnpi.so \
+    vendor/samsung/j1minive3g/proprietary/lib/libnvexchange.so:system/lib/libnvexchange.so \
+    vendor/samsung/j1minive3g/proprietary/lib/libvbeffect.so:system/lib/libvbeffect.so \
+    vendor/samsung/j1minive3g/proprietary/lib/libvbpga.so:system/lib/libvbpga.so \
     vendor/samsung/j1minive3g/proprietary/lib/libvtmanager.so:system/lib/libvtmanager.so \
     vendor/samsung/j1minive3g/proprietary/lib/libvtstack.so:system/lib/libvtstack.so \
     vendor/samsung/j1minive3g/proprietary/lib/libynoise.so:system/lib/libynoise.so \
-    vendor/samsung/j1minive3g/proprietary/lib/modules/mali.ko:system/lib/modules/mali.ko \
     vendor/samsung/j1minive3g/proprietary/lib/modules/pskey_bt.txt:system/lib/modules/pskey_bt.txt \
-    vendor/samsung/j1minive3g/proprietary/lib/modules/sprdwl.ko:system/lib/modules/sprdwl.ko \
     vendor/samsung/j1minive3g/proprietary/lib/soundfx/libaudioeffectoffload.so:system/lib/soundfx/libaudioeffectoffload.so \
     vendor/samsung/j1minive3g/proprietary/lib/soundfx/libaudiosa_sec.so:system/lib/soundfx/libaudiosa_sec.so \
     vendor/samsung/j1minive3g/proprietary/lib/soundfx/libmyspace.so:system/lib/soundfx/libmyspace.so \
     vendor/samsung/j1minive3g/proprietary/usr/keylayout/gpio-keys.kl:system/usr/keylayout/gpio-keys.kl \
-    vendor/samsung/j1minive3g/proprietary/usr/keylayout/sci-keypad.kl:system/usr/keylayout/sci-keypad.kl \
     vendor/samsung/j1minive3g/proprietary/vendor/firmware/vbc_eq:system/vendor/firmware/vbc_eq \
     vendor/samsung/j1minive3g/proprietary/vendor/lib/libWVStreamControlAPI_L3.so:system/vendor/lib/libWVStreamControlAPI_L3.so \
     vendor/samsung/j1minive3g/proprietary/vendor/lib/libbt-vendor.so:system/vendor/lib/libbt-vendor.so \
