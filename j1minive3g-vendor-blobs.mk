@@ -101,7 +101,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1minive3g/proprietary/lib/libgpspc.so:system/lib/libgpspc.so \
     vendor/samsung/j1minive3g/proprietary/lib/liblcsagent.so:system/lib/liblcsagent.so \
     vendor/samsung/j1minive3g/proprietary/lib/liblsc.so:system/lib/liblsc.so \
-    vendor/samsung/j1minive3g/proprietary/lib/libmemoryheapion.so:system/lib/libmemoryheapion.so \
     vendor/samsung/j1minive3g/proprietary/lib/libomission_avoidance.so:system/lib/libomission_avoidance.so \
     vendor/samsung/j1minive3g/proprietary/lib/libomx_avcdec_hw_sprd.so:system/lib/libomx_avcdec_hw_sprd.so \
     vendor/samsung/j1minive3g/proprietary/lib/libomx_avcdec_sw_sprd.so:system/lib/libomx_avcdec_sw_sprd.so \
